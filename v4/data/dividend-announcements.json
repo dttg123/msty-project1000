@@ -2,8 +2,14 @@
   "format": "dividend-os-official-distributions-v1",
   "symbol": "MSTY",
   "sourceURL": "https://yieldmaxetfs.com/our-etfs/msty/",
-  "retrievedAt": "2026-12-02T17:40:44.285Z",
+  "retrievedAt": "2026-12-03T21:40:28.476Z",
   "rows": [
+    {
+      "declaredDate": "2026-12-02",
+      "exDate": "2026-12-03",
+      "payDate": "2026-12-04",
+      "amountPerShareUSD": 0.1095
+    },
     {
       "declaredDate": "2026-11-25",
       "exDate": "2026-11-27",
@@ -93,12 +99,6 @@
       "exDate": "2026-08-20",
       "payDate": "2026-08-21",
       "amountPerShareUSD": 0.162
-    },
-    {
-      "declaredDate": "2026-08-12",
-      "exDate": "2026-08-13",
-      "payDate": "2026-08-14",
-      "amountPerShareUSD": 0.1809
     }
   ]
 }
